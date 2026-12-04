@@ -1,9 +1,9 @@
 {
   "status": "SUCCESS",
-  "lastSyncedUTC": "2026-12-03T20:56:04.070187+00:00",
+  "lastSyncedUTC": "2026-12-04T10:35:07.106672+00:00",
   "syncedCount": 18,
   "totalCount": 18,
-  "executionTimeSeconds": 7.68,
+  "executionTimeSeconds": 11.09,
   "zeroKeysUsed": true,
   "features": [
     "5Y_series",
